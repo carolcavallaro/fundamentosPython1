@@ -1,0 +1,12 @@
+nome = input("Qual é o seu nome? ")
+# print("Olá + nome + ! Seja bem-vinda.")
+# print("Olá, {}! Seja bem-vinda.".format(nome))
+print(f"Olá, {nome}!")
+idade = input("Qual é a sua idade? ")
+# print(f"{nome}, você tem {idade} anos.")
+print("{}, bem vinda ao meu programa.\nVocê tem {} anos.".format(nome, idade))
+num1 = int(input("Digite um número de 0 à 10. "))
+num2 = int(input("Digite outro número: "))
+print(num1+num2)
+# print(f"{int(num1)+int(num2)}")
+# print(num1,num2)"""para colocar os números com espaço entre eles"""
