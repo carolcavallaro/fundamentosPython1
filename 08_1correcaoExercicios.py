@@ -8,8 +8,9 @@ valorTotal = latasNecessarias * 80
 print(f"Você precisará de {latasNecessarias}.")
 print(f"E custará R$ {valorTotal:.2f}")
 
-# 3 números
+# --------------------------------------------------------------------------------
 
+# 3 números
 num1 = int(input("Digite um número: "))
 num2 = int(input("Digite outro número: "))
 num3 = int(input("Digite mais um número: "))
